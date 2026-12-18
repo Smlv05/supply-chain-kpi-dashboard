@@ -1,0 +1,50 @@
+-- Paste each measure via Modeling > New Measure. Measures live in the "orders" or "inventory_weekly" table.
+
+Total Order Lines = COUNTROWS(orders)
+
+Qty Ordered = SUM(orders[qty_ordered])
+
+Qty Delivered = SUM(orders[qty_delivered])
+
+Fill Rate % = DIVIDE([Qty Delivered], [Qty Ordered])
+
+On-Time Lines =
+COUNTROWS(
+    FILTER(orders, NOT ISBLANK(orders[delivered_date]) && orders[delivered_date] <= orders[promised_date])
+)
+
+On-Time % = DIVIDE([On-Time Lines], [Total Order Lines])
+
+OTIF Lines =
+COUNTROWS(
+    FILTER(
+        orders,
+        NOT ISBLANK(orders[delivered_date])
+            && orders[delivered_date] <= orders[promised_date]
+            && orders[qty_delivered] = orders[qty_ordered]
+    )
+)
+
+OTIF % = DIVIDE([OTIF Lines], [Total Order Lines])
+
+Lost Sales PLN =
+SUMX(
+    orders,
+    (orders[qty_ordered] - orders[qty_delivered]) * RELATED(products[unit_price_pln])
+)
+
+Revenue PLN =
+SUMX(orders, orders[qty_delivered] * RELATED(products[unit_price_pln]))
+
+Missing Delivery Date Lines = COUNTROWS(FILTER(orders, ISBLANK(orders[delivered_date])))
+
+-- Inventory
+
+Total Stock = SUM(inventory_weekly[stock_on_hand])
+
+Stock-out Weeks = COUNTROWS(FILTER(inventory_weekly, inventory_weekly[stock_on_hand] = 0))
+
+Weeks Below Safety Stock =
+COUNTROWS(FILTER(inventory_weekly, inventory_weekly[stock_on_hand] < inventory_weekly[safety_stock]))
+
+-- Format % measures as Percentage (Measure tools > Format > Percentage, 1 decimal).

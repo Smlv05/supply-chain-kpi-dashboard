@@ -1,0 +1,25 @@
+store_id,store_name,city,channel,warehouse_id
+S001,Warsaw Online 1,Warsaw,Online,W1
+S002,Warsaw Online 2,Warsaw,Online,W1
+S003,Lodz Store 1,Lodz,Store,W1
+S004,Lodz Online 2,Lodz,Online,W1
+S005,Radom Store 1,Radom,Store,W1
+S006,Radom Store 2,Radom,Store,W1
+S007,Poznan Store 1,Poznan,Store,W2
+S008,Poznan Store 2,Poznan,Store,W2
+S009,Wroclaw Online 1,Wroclaw,Online,W2
+S010,Wroclaw Online 2,Wroclaw,Online,W2
+S011,Szczecin Online 1,Szczecin,Online,W2
+S012,Szczecin Store 2,Szczecin,Store,W2
+S013,Gdansk Online 1,Gdansk,Online,W3
+S014,Gdansk Store 2,Gdansk,Store,W3
+S015,Bydgoszcz Store 1,Bydgoszcz,Store,W3
+S016,Bydgoszcz Store 2,Bydgoszcz,Store,W3
+S017,Olsztyn Online 1,Olsztyn,Online,W3
+S018,Olsztyn Online 2,Olsztyn,Online,W3
+S019,Krakow Online 1,Krakow,Online,W4
+S020,Krakow Store 2,Krakow,Store,W4
+S021,Katowice Store 1,Katowice,Store,W4
+S022,Katowice Online 2,Katowice,Online,W4
+S023,Rzeszow Store 1,Rzeszow,Store,W4
+S024,Rzeszow Online 2,Rzeszow,Online,W4

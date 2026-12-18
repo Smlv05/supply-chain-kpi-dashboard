@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_cost_pln,unit_price_pln
+P001,Milk 2%,Dairy,12.05,15.17
+P002,Yogurt Natural,Dairy,6.04,8.02
+P003,butter 82% ,Dairy,13.65,20.3
+P004,Cheese Gouda,Dairy,16.22,20.77
+P005,Kefir,Dairy,8.46,10.66
+P006,Cola 1.5L,Beverages,5.11,7.29
+P007,Mineral Water 1.5L,Beverages,1.94,2.56
+P008,Orange Juice 1L,Beverages,12.22,17.61
+P009,Energy Drink 0.5L,Beverages,5.14,7.49
+P010,Iced Tea 1.5L,Beverages,14.86,18.61
+P011,Potato Chips Paprika,Snacks,14.8,22.12
+P012,Orange Juice 1L ,Snacks,7.11,9.27
+P013,Chocolate Bar Milk,Snacks,17.29,23.65
+P014,Wafers Hazelnut,Snacks,3.03,3.89
+P015,Pretzels,Snacks,15.48,22.62
+P016,Laundry Gel 2L,Household,14.82,22.31
+P017,Dish Soap 1L,Household,10.35,16.46
+P018,Paper Towels 2pk,Household,7.75,11.18
+P019,Toilet Paper 8pk,Household,15.19,22.28
+P020,Trash Bags 35L,Household,15.72,22.83
+P021,LAUNDRY GEL 2L,Bakery,13.13,16.62
+P022,Croissant 4pk,Bakery,5.26,7.11
+P023,Rye Bread,Bakery,2.82,3.75
+P024,Baguette,Bakery,3.17,4.27
+P025,Muffins Chocolate 4pk,Bakery,11.99,16.52
